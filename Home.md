@@ -6,4 +6,4 @@ Many people are always looking for angular cheilitis cure from the world of conv
 
 Below are 11 top angular cheilitis home remedies that have been proven to work in curing the inflammation.
 
-`<a href="http://improvingmyappearance.com/11-angular-cheilitis-cure/">Angular Cheilitis Home Remedy</a>`
+[Angular Cheilitis Home Remedy](http://improvingmyappearance.com/11-angular-cheilitis-cure/)
